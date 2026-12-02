@@ -30,3 +30,4 @@ def animate_selected_objects(window): # animates selected objects based on the p
                 cmds.setKeyframe(obj, time=frame) # sets a keyframe for the selected object
     finally:
         cmds.undoInfo(closeChunk=True) # closes the undo chunk
+# correction

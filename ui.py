@@ -177,3 +177,4 @@ class AnimationMenuWindow(QWidget):
         v_layout1.addWidget(self.generate_button)
         self.setLayout(v_layout1)
         # -----------------------------------------------
+# correction
